@@ -12,8 +12,13 @@ Check out the [youtube video](https://youtu.be/7VFo3wvVrUM)
 
 ## Run on your computer
 - Make sure you installed `node.js` on your computer.
+- Clone the repo
 - Install dependencies
 - Copy `example.config.yml` to `config.yml` and edit it to your preference.
 - `npm run start`
 
+## Run using docker
+- Clone the repo
+- Copy `example.config.yml` to `config.yml` and edit it to your preference.
+- `docker-compose up` 
 
