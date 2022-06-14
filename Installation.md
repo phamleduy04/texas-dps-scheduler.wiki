@@ -1,4 +1,4 @@
-If you are new to this or not a developer, I would suggest using [replit](#Replit) because that just requires you to have a browser. Details below
+If you are new to this or not a developer, I would suggest using [replit](#replit-easiest-way) because that just requires you to have a browser. Details below
 
 ## Replit (easiest way)
 Check out the [youtube video](https://youtu.be/7VFo3wvVrUM)
