@@ -7,6 +7,7 @@ If you are new to this or not a developer, I would suggest using [replit](https:
 - `npm run start`
 
 ## Replit
+Check out the [youtube video](https://youtu.be/7VFo3wvVrUM)
 [![Run on Repl.it](https://repl.it/badge/github/phamleduy04/texas-dps-scheduler)](https://replit.com/github/phamleduy04/texas-dps-scheduler)
 
 - Import the code from GitHub (button above or manually import)
