@@ -8,9 +8,10 @@ If you are new to this or not a developer, I would suggest using [replit](https:
 
 ## Replit
 Check out the [youtube video](https://youtu.be/7VFo3wvVrUM)
+
 [![Run on Repl.it](https://repl.it/badge/github/phamleduy04/texas-dps-scheduler)](https://replit.com/github/phamleduy04/texas-dps-scheduler)
 
 - Import the code from GitHub (button above or manually import)
-- Duplicate `example.config.yml` and rename to `config.yml`. 
+- Duplicate `example.config.yml` and rename it to `config.yml`. 
 - Press Run :)
-- If you use a free plan please use monitor service like [uptimerobot](https://uptimerobot.com/) or [cron-job](https://cron-job.org/en/).
+- If you use a free plan please use monitor services like [uptimerobot](https://uptimerobot.com/) or [cron-job](https://cron-job.org/en/).
