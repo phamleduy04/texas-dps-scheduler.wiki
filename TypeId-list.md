@@ -1,3 +1,5 @@
+**If you need to renew your Texas ID, please check the [DPS website](https://public.txdpsscheduler.com/) before proceeding. Maybe you can renew it online!**
+ 
 What is TypeId? This is an Id of the services that the DPS provided. This need to be set on `config.yml` file based on your preference!
 
 If you need to `Apply for first time Texas DL/Permit` the typeId is `71`. More on the table below
