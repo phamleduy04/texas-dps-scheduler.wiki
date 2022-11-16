@@ -8,6 +8,7 @@ Check out the [youtube video](https://youtu.be/7VFo3wvVrUM). It is a little bit 
 - Import the code from GitHub (button above or manually import)
 - Duplicate `example.config.yml` and rename it to `config.yml`. 
 - Edit `config.yml` to your information.
+- Make sure the `webserver` option is set to true.
 - Press Run :)
 - If you use a free plan please use monitor services like [uptimerobot](https://uptimerobot.com/) or [cron-job](https://cron-job.org/en/).
 
