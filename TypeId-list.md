@@ -33,5 +33,4 @@ If you need to `Apply for first time Texas DL/Permit` the typeId is `71`. More o
 | 101 | Lawful Presence Verification Complete | 
 | 121 | Non-CDL Class A/Class B | 
 | 710 | Service not listed or my license is not eligible | 
-| 901 | I am required to take a road test | 
 
