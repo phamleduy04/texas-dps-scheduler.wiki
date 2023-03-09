@@ -6,11 +6,6 @@ If you need to `Apply for first time Texas DL/Permit` the typeId is `71`. More o
 
 | TypeId | Service name |
 |---|---|
-| 11 | CDL | 
-| 21 | Class C | 
-| 31 | Class M | 
-| 51 | RV | 
-| 61 | Public Safety | 
 | 71 | Apply for first time Texas DL/Permit | 
 | 72 | Apply for first time Texas ID | 
 | 73 | Apply for first time Texas CLP/CDL | 
@@ -31,6 +26,16 @@ If you need to `Apply for first time Texas DL/Permit` the typeId is `71`. More o
 | 89 | ID Address Change | 
 | 91 | Schedule a home-bound visit | 
 | 101 | Lawful Presence Verification Complete | 
-| 121 | Non-CDL Class A/Class B | 
 | 710 | Service not listed or my license is not eligible | 
+
+List of Driving Tests:
+| TypeId | Driving Test Type |
+| --- | --- |
+| 11 | CDL | 
+| 21 | Class C | 
+| 31 | Class M | 
+| 51 | RV | 
+| 61 | Public Safety | 
+| 121 | Non-CDL Class A/Class B | 
+
 
