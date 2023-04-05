@@ -8,7 +8,7 @@ Check out the [youtube video](https://youtu.be/7VFo3wvVrUM). It is a little bit 
 - Import the code from GitHub (button above or manually import)
 - Duplicate `example.config.yml` and rename it to `config.yml`. 
 - Edit `config.yml` to your information.
-- **IMPORTANT**: Set `loadFromEnv` and `webserver` to true in `config.yml`
+- **IMPORTANT**: Set `loadFromEnv` and `webserver` to `true` in `config.yml`
 - Press `secrets` button on replt and then add data based on `example.env` file.
 <img width="523" alt="Screen Shot 2023-04-03 at 4 39 42 PM" src="https://user-images.githubusercontent.com/32657584/229633510-09029768-cf5f-4b94-9918-23b0fd26c88e.png">
 - Press Run :)
