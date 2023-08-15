@@ -15,8 +15,10 @@ Check out the [youtube video](https://youtu.be/JT769XpTYJk). It is a little bit 
 - Press Run :)
 - If you use a free plan please use monitor services like [uptimerobot](https://uptimerobot.com/) or [cron-job](https://cron-job.org/en/).
 
+- **IMPORTANT**: After you got an appointment, delete the website from monitor services. If not, the monitor service keeps "ping" the website and your bot will start scheduling again.
+
 ## Run on your computer
-- Make sure you installed [node.js](https://nodejs.org/en/) on your computer.
+- Ensure you installed [node.js](https://nodejs.org/en/) on your computer.
 - Clone the repo
 - Install dependencies
 - Copy `example.config.yml` to `config.yml` and edit it to your preference.
