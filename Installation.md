@@ -1,6 +1,10 @@
-If you are new to this or not a developer, I would suggest using [replit](#replit-easiest-way) because that just requires you to have a browser. Details below
+If you are new to this or not a developer, I would suggest using Glitch because that just requires you to have a browser. Details below
 
-## Replit (easiest way)
+# Warning: The Replit way currently has some issues running. I will update the post later
+
+## Replit (currently having issues)
+Currently a lot of users reported issues when using repl.it! Track the issue [here](https://github.com/phamleduy04/texas-dps-scheduler/issues/101)
+
 Check out the [youtube video](https://youtu.be/pfrTZ3JQLYY). It is a little bit outdated but still contains information to set it up correctly :)
 
 [![Run on Repl.it](https://repl.it/badge/github/phamleduy04/texas-dps-scheduler)](https://replit.com/github/phamleduy04/texas-dps-scheduler)
