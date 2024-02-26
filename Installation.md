@@ -2,6 +2,20 @@ If you are new to this or not a developer, I would suggest using Glitch because 
 
 # Warning: The Replit way currently has some issues running. I will update the post later
 
+## Alternative to Repl.it (free)
+
+
+### Both I will make a video to setup for this :)
+
+- [Glitch](https://glitch.com/)
+  - Require webserver + uptime option to keep it running.
+  - In my opinion its harder to setup than repl.it
+
+- Github Codespaces
+  - More customizable than Gltich
+  - Only free for 60 hours/month (which is plenty for your need if you only need 1 appointment)
+  - Harder to setup if you don't have coding skill (will have a video later)
+
 ## Replit (currently having issues)
 Currently a lot of users reported issues when using repl.it! Track the issue [here](https://github.com/phamleduy04/texas-dps-scheduler/issues/101)
 
