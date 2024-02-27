@@ -7,10 +7,6 @@ If you are new to this or not a developer, I would suggest using Glitch because 
 
 ### Both I will make a video to setup for this :)
 
-- [Glitch](https://glitch.com/)
-  - Require webserver + uptime option to keep it running.
-  - In my opinion its harder to setup than repl.it
-
 - Github Codespaces
   - More customizable than Gltich
   - Only free for 60 hours/month (which is plenty for your need if you only need 1 appointment)
