@@ -12,6 +12,7 @@ If you are new to this or not a developer, I would suggest using Github Codespac
   - **If you want to change config after you run or just stop the app, just use Ctrl + C in the terminal and it will stop**
   - After you done you will get an email and a text (if you set your phone number)
   - REMEMBER to destroy your codespace, or it will use up your allowance (60 hours/month for free users)
+  - Check your current allowance [here](https://github.com/settings/billing/summary)
 
 ## Replit (currently having issues)
 Currently a lot of users reported issues when using repl.it! Track the issue [here](https://github.com/phamleduy04/texas-dps-scheduler/issues/101)
