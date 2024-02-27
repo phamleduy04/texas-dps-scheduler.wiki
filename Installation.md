@@ -7,7 +7,9 @@ If you are new to this or not a developer, I would suggest using Github Codespac
   - Go to Codespaces → Create Codespace on main
   - Duplicate `example.config.yml` and rename it to `config.yml`
   - Edit `config.yml` to your preferences.
-  - Open hamburger menu on the left pane -> run -> run without debugging
+  - Open hamburger menu on the left pane -> terminal -> open new terminal
+  - Enter `npm run start` and enter.
+  - **If you want to change config after you run or just stop the app, just use Ctrl + C in the terminal and it will stop**
   - After you done you will get an email and a text (if you set your phone number)
   - REMEMBER to destroy your codespace, or it will use up your allowance (60 hours/month for free users)
 
