@@ -1,7 +1,8 @@
 If you are new to this or not a developer, I would suggest using Github Codespaces because that just requires you to have a browser. Details below
 
 ## Github Codespaces
-  - Only free for 60 hours/month (which is plenty for your need if you only need 1-2 appointment/month)
+  ### Free user get 60 hours/month (which is plenty for your need if you only need 1-2 appointment/month)
+
   - Go to the code section and press the green "Code button"  
   - Go to Codespaces → Create Codespace on main
   - Duplicate `example.config.yml` and rename it to `config.yml`
