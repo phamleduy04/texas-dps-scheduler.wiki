@@ -1,15 +1,14 @@
-If you are new to this or not a developer, I would suggest using Glitch because that just requires you to have a browser. Details below
+If you are new to this or not a developer, I would suggest using Github Codespaces because that just requires you to have a browser. Details below
 
-# Warning: The Replit way currently has some issues running. I will update the post later
-
-## Alternative to Repl.it (free)
-
-
-### Both I will make a video to setup for this :)
-
-- Github Codespaces
+## Github Codespaces
   - Only free for 60 hours/month (which is plenty for your need if you only need 1-2 appointment/month)
-  - Harder to setup if you don't have coding skill
+  - Go to the code section and press the green "Code button"  
+  - Go to Codespaces → Create Codespace on main
+  - Duplicate `example.config.yml` and rename it to `config.yml`
+  - Edit `config.yml` to your preferences.
+  - Open hamburger menu on the left pane -> run -> run without debugging
+  - After you done you will get an email and a text (if you set your phone number)
+  - REMEMBER to destroy your codespace, or it will use up your allowance (60 hours/month for free users)
 
 ## Replit (currently having issues)
 Currently a lot of users reported issues when using repl.it! Track the issue [here](https://github.com/phamleduy04/texas-dps-scheduler/issues/101)
