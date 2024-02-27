@@ -8,9 +8,8 @@ If you are new to this or not a developer, I would suggest using Glitch because 
 ### Both I will make a video to setup for this :)
 
 - Github Codespaces
-  - More customizable than Gltich
-  - Only free for 60 hours/month (which is plenty for your need if you only need 1 appointment)
-  - Harder to setup if you don't have coding skill (will have a video later)
+  - Only free for 60 hours/month (which is plenty for your need if you only need 1-2 appointment/month)
+  - Harder to setup if you don't have coding skill
 
 ## Replit (currently having issues)
 Currently a lot of users reported issues when using repl.it! Track the issue [here](https://github.com/phamleduy04/texas-dps-scheduler/issues/101)
