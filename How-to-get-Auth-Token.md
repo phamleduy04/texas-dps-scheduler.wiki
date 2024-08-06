@@ -1,3 +1,8 @@
+## Why?
+- Auth token is now required to send requests to the official DPS scheduler. The automated way is on development so here is how you can get the token manually.
+
+
+## Steps
 - Go to the [official appointment website](https://public.txdpsscheduler.com/)
 - Turn on dev tools (F12 or Ctrl + Shift + I or Command + Shift + I for Mac)
 - On the top of the dev tools, go to the Network tab
