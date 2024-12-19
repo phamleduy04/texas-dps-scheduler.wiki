@@ -2,7 +2,7 @@ Since TX DPS implements [auth endpoint changes](https://github.com/phamleduy04/t
 
 I have implement a few options here.
 
-## Manually get it
+## Manually
 This option is the most stable one. But the drawbacks is the auth token is expired every 10-15 minutes and you have to regenerate it yourself.
 
 Guide avaliable [here](https://github.com/phamleduy04/texas-dps-scheduler/wiki/How-to-get-Auth-Token)
