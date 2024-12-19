@@ -12,10 +12,17 @@
 
 <img width="748" alt="Screenshot 2024-08-06 at 10 12 57 AM" src="https://github.com/user-attachments/assets/15d53819-d35f-465b-b371-27ed41591418">
 
-- Go to the `payload` tab and copy the token at `RecaptchaToken`
+- Go to the `response` tab and copy the token
 
-<img width="390" alt="Screenshot 2024-08-06 at 1 27 34 PM" src="https://github.com/user-attachments/assets/e5b1c55c-0ae2-41ea-9ff5-bb6e7739194e">
+![image](https://github.com/user-attachments/assets/c7c704d0-d487-4a8f-980d-652c63ef2953)
 
 
-- Paste to the config.yml file.
+- Paste to the config.yml file:
+
+```
+appSettings:
+  # Keep this empty, if it didnt work for you, use the wiki below to obtain one
+  # https://github.com/phamleduy04/texas-dps-scheduler/wiki/How-to-get-Auth-Token
+  authToken: <REPLACE_ME>
+```
 
