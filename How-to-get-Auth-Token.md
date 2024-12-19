@@ -19,7 +19,7 @@
 
 - Paste to the config.yml file:
 
-```
+```yaml
 appSettings:
   # Keep this empty, if it didnt work for you, use the wiki below to obtain one
   # https://github.com/phamleduy04/texas-dps-scheduler/wiki/How-to-get-Auth-Token
