@@ -1,4 +1,4 @@
-Since [auth endpoint changes](https://github.com/phamleduy04/texas-dps-scheduler/issues/175) the app is not working anymore.
+Since TX DPS implements [auth endpoint changes](https://github.com/phamleduy04/texas-dps-scheduler/issues/175) the app is not working anymore.
 
 I have implement a few options here.
 
