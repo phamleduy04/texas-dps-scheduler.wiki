@@ -17,7 +17,7 @@
 ![image](https://github.com/user-attachments/assets/c7c704d0-d487-4a8f-980d-652c63ef2953)
 
 
-- Paste to the config.yml file:
+- Edit `config.yml` file:
 
 ```yaml
 appSettings:
