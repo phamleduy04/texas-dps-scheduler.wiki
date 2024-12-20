@@ -1,7 +1,7 @@
 If you are new to this or not a developer, I would suggest using Github Codespaces because that just requires you to have a browser. Details below
 
 ## Github Codespaces
-> [!IMPORTANT]  
+> [!NOTE]  
 > Github Codespace only support solver options, I tried browser but it never work properly.
 
   - Youtube Video [Here](https://youtu.be/H1cYwQ16sws)
@@ -16,8 +16,8 @@ If you are new to this or not a developer, I would suggest using Github Codespac
   - Wait until the command run correctly, type `npm run start` and enter.
   - **If you want to change config after you run or just stop the app, just use Ctrl + C in the terminal and it will stop**
   - After you done you will get an email and a text (if you set your phone number)
-  - REMEMBER to destroy your codespace, or it will use up your allowance (60 hours/month for free users)
-  - Check your current allowance [here](https://github.com/settings/billing/summary)
+> [!WARNING]  
+> REMEMBER to destroy your codespace, or it will use up your allowance (60 hours/month for free users). Check your current allowance [here](https://github.com/settings/billing/summary)
 
 ## Run on your computer
 - Ensure you installed [node.js](https://nodejs.org/en/) on your computer.
