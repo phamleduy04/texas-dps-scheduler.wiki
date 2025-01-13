@@ -17,12 +17,3 @@
 ![image](https://github.com/user-attachments/assets/c7c704d0-d487-4a8f-980d-652c63ef2953)
 
 
-- Edit `config.yml` file:
-
-```yaml
-appSettings:
-  # Keep this empty, if it didnt work for you, use the wiki below to obtain one
-  # https://github.com/phamleduy04/texas-dps-scheduler/wiki/How-to-get-Auth-Token
-  authToken: <REPLACE_ME>
-```
-
