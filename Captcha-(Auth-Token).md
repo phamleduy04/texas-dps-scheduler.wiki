@@ -19,7 +19,7 @@ I have implement a few options here.
     #   solverApiToken: ''
 ```
 
-Guide avaliable [here](https://github.com/phamleduy04/texas-dps-scheduler/wiki/How-to-get-Auth-Token)
+How to get auth token: [here](https://github.com/phamleduy04/texas-dps-scheduler/wiki/How-to-get-Auth-Token)
 
 
 ## Browser Solving
