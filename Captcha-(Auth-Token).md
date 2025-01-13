@@ -3,7 +3,21 @@ Since TX DPS implements [auth endpoint changes](https://github.com/phamleduy04/t
 I have implement a few options here.
 
 ## Manually
-This option is the most stable one. But the drawbacks is the auth token is expired every 20 minutes and you have to regenerate it yourself.
+> [!IMPORTANT]  
+> This strategy currently not working with Docker.
+
+
+- Edit `config.yml` file:
+
+```yaml
+  captcha:
+    # Avaliable options: solver, browser or manual
+    strategy: 'manual'
+    # solverOptions:
+    #   # Avaliable options: capsolver
+    #   solverService: ''
+    #   solverApiToken: ''
+```
 
 Guide avaliable [here](https://github.com/phamleduy04/texas-dps-scheduler/wiki/How-to-get-Auth-Token)
 
@@ -19,12 +33,11 @@ Set `captcha` section like this:
 
 ```yaml
   captcha:
-    # Avaliable options: solver or browser
-    strategy: 'solver'
+    # Avaliable options: solver, browser or manual
+    strategy: 'browser'
     # solverOptions:
     #   # Avaliable options: capsolver
     #   solverService: ''
-    #   # solverApiToken: ''
     #   solverApiToken: ''
 ```
 
@@ -41,7 +54,7 @@ Setup in your `config.yml` file:
 
 ```yaml
   captcha:
-    # Avaliable options: solver or browser
+    # Avaliable options: solver, browser or manual
     strategy: 'solver'
     solverOptions:
       # Avaliable options: capsolver, 2captcha
