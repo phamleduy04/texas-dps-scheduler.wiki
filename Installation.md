@@ -2,7 +2,7 @@ If you are new to this or not a developer, I would suggest using Github Codespac
 
 ## Github Codespaces
 > [!NOTE]  
-> Github Codespace only support solver options, I tried browser but it never work properly.
+> Github Codespace might get issues with token acceptance. If you get 403s try using local method.
 
   - Youtube Video [Here](https://youtu.be/H1cYwQ16sws)
   ### Free user get 60 hours/month (which is plenty for your need if you only need 1-2 appointment/month)
