@@ -6,7 +6,11 @@
 - Go to the [official appointment website](https://public.txdpsscheduler.com/)
 - Turn on dev tools (F12 or Ctrl + Shift + I or Command + Shift + I for Mac)
 - On the top of the dev tools, go to the Network tab
-- Enter your first name, last name, zip and hit next.
+- Enter your first name, last name, last4SSN and hit next.
+
+> [!NOTE]
+> Make sure your first name, last name, last4SSN are **the exact same** with your `config.yml` file. If not the token will be rejected when you start hold/booking the slot.
+
 - Check on the dev tools for auth endpoint (there should be 2 auth endpoint)
 - Go to the one that the request method is POST
 
