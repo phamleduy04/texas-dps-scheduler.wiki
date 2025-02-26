@@ -1,5 +1,5 @@
 ## Why?
-- Captcha token is now required to get an auth token, which is used to send requests to the official DPS scheduler. The automated way is on development so here is how you can get the token manually.
+- Use to send requests to the official DPS scheduler, if dont have this all request to DPS scheduler will be rejected. The free and automated way like broswer method are not stable.
 
 
 ## Steps
