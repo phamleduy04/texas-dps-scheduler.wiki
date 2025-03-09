@@ -41,10 +41,10 @@ Set `captcha` section like this:
     #   solverApiToken: ''
 ```
 
-## External Solver (require payment)
+## External Solver (require payment) (not stable)
 
 > [!IMPORTANT]  
-> I tried with 2captcha but it didn't work. So it will really depends on the quality of the solving service.
+> This currently don't work. Follow [this issue](https://github.com/phamleduy04/texas-dps-scheduler/issues/200#issuecomment-2709033063) to learn more
 
 This one will use an external captcha solving service (like capsolver) to solve it. Price is cheap (around $0.0030 per solve). 1 solve last around 20 minutes, so if a booking take 5 hours will cost you around 15 solves (around $0.045).
 
