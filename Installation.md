@@ -21,10 +21,9 @@ If you are new to this or not a developer, I would suggest using Github Codespac
 
 ## Run on your computer
 - Ensure you installed [node.js](https://nodejs.org/en/) on your computer.
-- Clone the repo
-- Install dependencies
+- Clone/Download the repo
+- Install dependencies (`npm install`)
 - Copy `example.config.yml` to `config.yml` and edit it to your preference.
-- `npm install`
 - `npm run start`
 
 > [!NOTE]  
