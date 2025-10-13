@@ -20,10 +20,10 @@ If you are new to this or not a developer, I would suggest using Github Codespac
 > REMEMBER to destroy your codespace, or it will use up your allowance (60 hours/month for free users). Check your current allowance [here](https://github.com/settings/billing/summary)
 
 ## Run on your computer
-- Ensure you installed [node.js](https://nodejs.org/en/) on your computer.
+- Ensure you installed [node.js](https://nodejs.org/en/) on your computer. (LTS version)
 - Clone/Download the repo
 - Install dependencies (`npm install`)
-- Install browser (`npx patchright install --with-deps --no-shell chromium`)
+- Install chromium (`npx patchright install --with-deps --no-shell chromium`)
 - Copy `example.config.yml` to `config.yml` and edit it to your preference.
 - `npm run start`
 
