@@ -21,7 +21,8 @@ If you are new to this or not a developer, I would suggest using Github Codespac
 
 ## Run on your computer
 - Ensure you installed [node.js](https://nodejs.org/en/) on your computer. (LTS version)
-- Clone/Download the repo
+- Clone/Download the repo and unzip
+- Open powershell/terminal in the unzipped folder
 - Install dependencies (`npm install`)
 - Install chromium (`npx patchright install --with-deps --no-shell chromium`)
 - Copy `example.config.yml` to `config.yml` and edit it to your preference.
