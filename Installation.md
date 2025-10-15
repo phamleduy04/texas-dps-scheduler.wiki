@@ -28,7 +28,8 @@ If you are new to this or not a developer, I would suggest using Github Codespac
 - `npm run start`
 
 > [!NOTE]  
-> If you have issues with timeout while getting token, try to create an `.env` file in the root project folder (same as `config.yml`) and add `HEADLESS=false` into the file.
+> If you get error `running script is disabled on this system`. Do this:
+> - Open Powershell as administrator, run `Set-ExecutionPolicy RemoteSigned -Scope CurrentUser`
 
 ## Run using docker-compose
 - Clone the repo
