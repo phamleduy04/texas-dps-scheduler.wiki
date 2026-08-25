@@ -17,7 +17,7 @@ Set `captcha` section like this:
     #   solverApiToken: ''
 ```
 
-## External Solver (require payment) (not stable)
+## External Solver (require payment)
 
 > [!IMPORTANT]  
 > This currently don't work. Follow [this issue](https://github.com/phamleduy04/texas-dps-scheduler/issues/200#issuecomment-2709033063) to learn more
