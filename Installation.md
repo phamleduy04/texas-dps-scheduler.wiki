@@ -1,3 +1,7 @@
+> [!TIP]
+> **Too much work to set this up yourself?** Let [License Now TX](https://licensenowtx.com) find and book your DPS appointment for you.
+> Use code **`BETATEST`** at checkout for **40% off**: $6 instead of $10. (first 100 users)
+
 Youtube video link: https://youtu.be/YdxDm3GPcWQ
 
 ## Run on your computer
